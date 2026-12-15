@@ -8,9 +8,15 @@ Built with HTML, CSS and JavaScript. Features include responsive glass surfaces,
 
 The public website accepts CV enquiries by email. The full CV is not stored in this repository.
 
-## Hosting
+## Published portfolio
 
-GitHub Pages deployment is configured in `.github/workflows/pages.yml`. Select GitHub Actions in Settings → Pages, then run the deployment workflow or push to main. The build publishes only the five HTML pages, stylesheet, script and assets. No API or package installation is required.
+Live website: **[https://mahadgr8.github.io/](https://mahadgr8.github.io/)**
+
+This repository is the source for the published HTML portfolio. The `main` branch is the publishing branch; the five HTML pages are sections of this one website.
+
+GitHub Pages deployment is configured in `.github/workflows/pages.yml` and runs on pushes to `main` or a manual dispatch. The build publishes only the five HTML pages, stylesheet, script and assets. No API or package installation is required.
+
+Branches named `dependabot/github_actions/...` hold proposed deployment-tool updates, not separate portfolio editions. Review and test those updates before merging; only `main` publishes automatically.
 
 ## Local preview
 
